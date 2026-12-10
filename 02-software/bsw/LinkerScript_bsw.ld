@@ -92,7 +92,7 @@ SECTIONS
 
     . = ALIGN(4);
     _ebss__bsw = .;         /* define a global symbol at bss end */
-    __bss_end__ = _ebss_bsw;
+    __bss_end__ = _ebss__bsw;
   } >RAM_BSW
 
   /* User_heap_stack section, used to check that there is enough RAM left */
