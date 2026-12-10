@@ -22,6 +22,8 @@
 *****************************************************************************
 */
 
+INCLUDE memory_mapping.ld
+
 /* Entry Point */
 ENTRY(Reset_Handler)
 
