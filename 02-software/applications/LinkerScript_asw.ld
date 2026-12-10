@@ -22,7 +22,7 @@
 *****************************************************************************
 */
 
-INCLUDE ../memory_mapping.ld
+INCLUDE memory_mapping.ld
 
 /* Sections */
 SECTIONS
