@@ -8,6 +8,7 @@
 # Author: Stéphane Amans                        #
 #################################################
 
+include make/makefile_global.mk
 
 #####################
 # Compilation flags #
@@ -37,11 +38,19 @@ CFLAGS_DEBUG := \
 #################
 # Linking flags #
 #################
-DFLAGS := \
-          $(ASFLAGS) \
-          -T"$(ROOT_DIR)target/stm32f103c8tx/LinkerScript.ld" \
-          -Wl,-Map=output.map \
-          -Wl,--gc-sections \
-          -specs=nano.specs \
-          -specs=nosys.specs
+LDFLAGS_BSW := \
+               $(ASFLAGS) \
+               -T"$(ROOT_DIR)/bsw/LinkerScript_bsw.ld" \
+               -Wl,-Map=$(BSW_BUILD_EXE_FOLDER)/bsw.map \
+               -Wl,--gc-sections \
+               -nostdlib \
+               -specs=nosys.specs
+              
+LDFLAGS_ASW := \
+               $(ASFLAGS) \
+               -T"$(ROOT_DIR)/applications/LinkerScript_asw.ld" \
+               -Wl,-Map=$(APPLICATIONS_BUILD_EXE_FOLDER)/asw.map \
+               -Wl,--gc-sections \
+               -nostdlib \
+               -specs=nosys.specs
           
