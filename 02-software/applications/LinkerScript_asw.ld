@@ -22,12 +22,7 @@
 *****************************************************************************
 */
 
-/* Memories definition */
-MEMORY
-{
-  RAM (xrw)		: ORIGIN = 0x20000000, LENGTH = 20K
-  ROM (rx)		: ORIGIN = 0x8000000, LENGTH = 64K
-}
+INCLUDE ../memory_mapping.ld
 
 /* Sections */
 SECTIONS
