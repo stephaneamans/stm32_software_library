@@ -47,9 +47,22 @@ endif
 ###########
 # Targets #
 ###########
-target1.elf : print_debug create_bsw_folder ${BSW_OBJ} create_applications_folder ${APPLICATIONS_OBJ_TARGET1}
+target1.elf : bsw.elf asw.elf
+#print_debug create_bsw_folder ${BSW_OBJ} create_applications_folder $#{APPLICATIONS_OBJ_TARGET1}
 
-target2.elf : print_debug create_bsw_folder ${BSW_OBJ} create_applications_folder ${APPLICATIONS_OBJ_TARGET2}
+target2.elf : print_debug create_bsw_folder ${BSW_OBJ} create_asw_folder ${APPLICATIONS_OBJ_TARGET2}
+
+bsw.elf : print_debug create_bsw_folder ${BSW_OBJ} 
+	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_BSW) -o $(BSW_BUILD_EXE_FOLDER)/$@
+	
+asw.elf : print_debug create_asw_folder ${APPLICATIONS_OBJ_TARGET1} 
+	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_ASW) -o $(APPLICATIONS_BUILD_EXE_FOLDER)/$@
+
+
+# Rule for C objects modules
+#${BSW_BUILD_EXE_FOLDER}
+#	@echo "Process ""$@" "module."
+#	@$(CC) $(LDFLAGS) -o target.elf $(BSW_BUILD_OBJ_FOLDER)
 
 .PHONY: clean create_bsw_folder create_applixcations_folder print_debug
 
@@ -60,11 +73,13 @@ create_bsw_folder:
 	@echo ${PRINT_BANNER} ${PRINT_START_BUILD_BASIC_SOFTWARE} ${PRINT_BANNER}
 	@echo ${PRINT_BUILD} ${PRINT_BSW_OBJECTS} ${PRINT_DIRECTORY} : ${BSW_BUILD_OBJ_FOLDER}
 	@mkdir -p ${BSW_BUILD_OBJ_FOLDER}
+	@mkdir -p ${BSW_BUILD_EXE_FOLDER}
 
-create_applications_folder:
+create_asw_folder:
 	@echo ${PRINT_BANNER} ${PRINT_START_BUILD_APPLICATION} ${PRINT_BANNER}
 	@echo ${PRINT_BUILD} ${PRINT_APPLICATIONS_OBJECTS} ${PRINT_DIRECTORY} : ${APPLICATIONS_BUILD_OBJ_FOLDER}
 	@mkdir -p ${APPLICATIONS_BUILD_OBJ_FOLDER}
+	@mkdir -p ${APPLICATIONS_BUILD_EXE_FOLDER}
 
 print_debug:
 	@echo debug = ${DEBUG}
