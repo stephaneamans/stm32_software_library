@@ -1,5 +1,7 @@
 /* Memory definitions */
 
+INCLUDE configuration/generated_memory_constants.ld
+
 MEMORY
 {
   RAM_ASW (xrw)		: ORIGIN = RAM_ASW_START, LENGTH = RAM_ASW_LENGTH
