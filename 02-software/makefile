@@ -50,7 +50,7 @@ endif
 target1.elf : print_debug prep_bsw ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1}
 	@$(CC) $(ASFLAGS) $(BSW_OBJ) ${APPLICATIONS_OBJ_TARGET1} $(LDFLAGS) -o $(BSW_BUILD_EXE_FOLDER)/$@
 
-target2.elf : print_debug create_bsw_folder ${BSW_OBJ} create_asw_folder ${APPLICATIONS_OBJ_TARGET2}
+
 
 # Rule for C objects modules
 #${BSW_BUILD_EXE_FOLDER}
