@@ -1,6 +1,6 @@
 /* Memory definitions */
 
-INCLUDE configuration/generated_memory_constants.ld
+INCLUDE applications/configuration/generated_memory_constants.ld
 
 MEMORY
 {
