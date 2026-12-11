@@ -19,8 +19,7 @@ include applications/makefile.mk
 # Create VPATH from source files paths:
 VPATH = \
         ${BSW_SRC} \
-        ${APPLICATIONS_SRC_TARGET1} \
-        ${APPLICATIONS_SRC_TARGET2}
+        ${APPLICATIONS_SRC_TARGET1}
 
 
 ###################################
