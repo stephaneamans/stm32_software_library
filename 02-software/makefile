@@ -52,11 +52,11 @@ target1.elf : print_debug prep_bsw ${BSW_OBJ} prep_asw
 
 target2.elf : print_debug create_bsw_folder ${BSW_OBJ} create_asw_folder ${APPLICATIONS_OBJ_TARGET2}
 
-bsw.elf : print_debug create_bsw_folder ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1
-	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_BSW) -o $(BSW_BUILD_EXE_FOLDER)/$@
+/*bsw.elf : print_debug create_bsw_folder ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1
+	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_BSW) -o $(BSW_BUILD_EXE_FOLDER)/$@ */
 	
-asw.elf : print_debug create_asw_folder ${APPLICATIONS_OBJ_TARGET1} 
-	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_ASW) -o $(APPLICATIONS_BUILD_EXE_FOLDER)/$@
+/*asw.elf : print_debug create_asw_folder ${APPLICATIONS_OBJ_TARGET1} 
+	@$(CC) $(ASFLAGS) $(BSW_OBJ) $(LDFLAGS_ASW) -o $(APPLICATIONS_BUILD_EXE_FOLDER)/$@ */
 
 
 # Rule for C objects modules
