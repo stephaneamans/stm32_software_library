@@ -49,7 +49,6 @@ endif
 ###########
 target1.elf : print_debug create_bsw_objects create_asw_objects
 	@$(CC) $(ASFLAGS) $(BSW_OBJ) ${APPLICATIONS_OBJ_TARGET1} $(LDFLAGS) -o $(BSW_BUILD_EXE_FOLDER)/$@
-/*${BSW_OBJ} create_applications_folder $#{APPLICATIONS_OBJ_TARGET1}*/
 
 target2.elf : print_debug create_bsw_folder ${BSW_OBJ} create_asw_folder ${APPLICATIONS_OBJ_TARGET2}
 
