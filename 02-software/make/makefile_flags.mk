@@ -38,19 +38,11 @@ CFLAGS_DEBUG := \
 #################
 # Linking flags #
 #################
-LDFLAGS_BSW := \
-               $(ASFLAGS) \
-               -T"$(ROOT_DIR)/bsw/LinkerScript_bsw.ld" \
-               -Wl,-Map=$(BSW_BUILD_EXE_FOLDER)/bsw.map \
-               -Wl,--gc-sections \
-               -nostdlib \
-               -specs=nosys.specs
-              
-LDFLAGS_ASW := \
-               $(ASFLAGS) \
-               -T"$(ROOT_DIR)/applications/LinkerScript_asw.ld" \
-               -Wl,-Map=$(APPLICATIONS_BUILD_EXE_FOLDER)/asw.map \
-               -Wl,--gc-sections \
-               -nostdlib \
-               -specs=nosys.specs
+LDFLAGS := \
+           $(ASFLAGS) \
+           -T"$(ROOT_DIR)/main.ld" \
+           -Wl,-Map=$(BSW_BUILD_EXE_FOLDER)/bsw.map \
+           -Wl,--gc-sections \
+           -nostdlib \
+           -specs=nosys.specs
           
