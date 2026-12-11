@@ -56,7 +56,7 @@ target1.elf : print_debug prep_bsw ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET
 #	@echo "Process ""$@" "module."
 #	@$(CC) $(LDFLAGS) -o target.elf $(BSW_BUILD_OBJ_FOLDER)
 
-.PHONY: clean create_bsw_folder create_applixcations_folder print_debug
+.PHONY: clean prep_bsw prep_asw print_debug
 
 prep_bsw:
 	@echo ${PRINT_BUILD} ${PRINT_DIRECTORY}
