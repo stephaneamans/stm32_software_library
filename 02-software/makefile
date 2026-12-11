@@ -45,6 +45,8 @@ endif
 ###########
 # Targets #
 ###########
+all : target1.elf
+
 target1.elf : print_debug prep_bsw ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1}
 	@$(CC) $(ASFLAGS) $(BSW_OBJ) ${APPLICATIONS_OBJ_TARGET1} $(LDFLAGS) -o $(BSW_BUILD_EXE_FOLDER)/$@
 
