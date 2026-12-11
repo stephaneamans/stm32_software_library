@@ -8,7 +8,6 @@
 # Author: Stéphane Amans                        #
 #################################################
 
-
 # Create root directory path:
 ROOT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 
