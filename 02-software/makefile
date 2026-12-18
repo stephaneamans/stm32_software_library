@@ -11,6 +11,10 @@
 # Create root directory path:
 ROOT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
 
+##################################################
+# Include application software and bsw makefiles #
+##################################################
+include applications/configuration/generated_makefile_config.mk
 include make/makefile_flags.mk
 include make/makefile_global.mk
 include bsw/makefile.mk
