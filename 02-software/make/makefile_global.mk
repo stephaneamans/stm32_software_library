@@ -40,6 +40,10 @@ APPLICATIONS_SOURCES_FOLDER := $(subst project_side/,,$(APPLICATIONS_ROOT_DIR))
 APPLICATIONS_BUILD_FOLDER := ${BUILD_FOLDER}${APPLICATIONS}
 APPLICATIONS_BUILD_OBJ_FOLDER := ${APPLICATIONS_BUILD_FOLDER}objects/
 
+#Executables build folder:
+EXE := exe/
+EXE_BUILD_FOLDER := ${BUILD_FOLDER}${EXE}/executables/
+
 
 ##############################
 # Environement configuration #
