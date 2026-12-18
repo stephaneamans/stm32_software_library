@@ -49,9 +49,9 @@ endif
 ###########
 # Targets #
 ###########
-all : target1.elf
+all : $(OUTPUT_NAME).elf
 
-target1.elf : print_debug prep_bsw ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1}
+$(OUTPUT_NAME).elf : print_debug prep_bsw ${BSW_OBJ} prep_asw ${APPLICATIONS_OBJ_TARGET1}
 	@$(CC) $(ASFLAGS) $(BSW_OBJ) ${APPLICATIONS_OBJ_TARGET1} $(LDFLAGS) -o $(EXE_BUILD_FOLDER)/$@
 
 
@@ -69,7 +69,6 @@ prep_bsw:
 	@echo ${PRINT_START_BUILD_BASIC_SOFTWARE}
 	@echo ${PRINT_BUILD} ${PRINT_BSW_OBJECTS} ${PRINT_DIRECTORY} : ${BSW_BUILD_OBJ_FOLDER}
 	@mkdir -p ${BSW_BUILD_OBJ_FOLDER}
-	@mkdir -p ${BSW_BUILD_EXE_FOLDER}
 
 prep_asw:
 	@echo ${PRINT_START_BUILD_APPLICATION}
