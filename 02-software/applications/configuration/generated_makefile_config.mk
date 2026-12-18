@@ -23,11 +23,6 @@ ${APPLICATIONS}tests/test_usart.c \
 ${APPLICATIONS}tests/test_spi_target1.c \
 ${APPLICATIONS}main.c
 
-APPLICATIONS_SRC_C_FILES_TARGET2 := \
-${APPLICATIONS}tests/test_usart.c \
-${APPLICATIONS}tests/test_spi_target2.c \
-${APPLICATIONS}main.c
-
 
 ###################################################
 # Create application software include folder list #
