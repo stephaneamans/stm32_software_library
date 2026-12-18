@@ -13,7 +13,7 @@
 ###########################
 # Custom application name #
 ###########################
-APP_NAME := target1
+OUTPUT_NAME := target1
 
 #################################################
 # Create application software source files list #
