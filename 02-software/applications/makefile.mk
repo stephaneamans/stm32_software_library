@@ -23,11 +23,9 @@ ${APPLICATIONS_INCLUDE_FOLDER}
 #####################################################################################
 # Create application software objects list from source files path.
 APPLICATIONS_OBJ_TARGET1 := $(foreach filename, $(addsuffix .o, $(basename $(notdir $(APPLICATIONS_SRC_C_FILES_TARGET1)))),${APPLICATIONS_BUILD_OBJ_FOLDER}${filename})
-APPLICATIONS_OBJ_TARGET2 := $(foreach filename, $(addsuffix .o, $(basename $(notdir $(APPLICATIONS_SRC_C_FILES_TARGET2)))),${APPLICATIONS_BUILD_OBJ_FOLDER}${filename})
 
 # Create application software list os source folders from source files paths.
 APPLICATIONS_SRC_TARGET1 := $(dir $(APPLICATIONS_SRC_C_FILES_TARGET1))
-APPLICATIONS_SRC_TARGET2 := $(dir $(APPLICATIONS_SRC_C_FILES_TARGET2))
 
 
 ##############################
