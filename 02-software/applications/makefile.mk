@@ -10,13 +10,6 @@
 # Author: Stéphane Amans                    #
 #############################################
 
-
-############################################################################
-# Include application software configuration makefile (generated) if exits #
-############################################################################
-include applications/configuration/generated_makefile_config.mk
-
-
 ###################################################
 # Create application software include folder list #
 ###################################################
