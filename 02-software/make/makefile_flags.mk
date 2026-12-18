@@ -41,7 +41,7 @@ CFLAGS_DEBUG := \
 LDFLAGS := \
            $(ASFLAGS) \
            -T"$(ROOT_DIR)/main.ld" \
-           -Wl,-Map=$(EXE_BUILD_FOLDER)/$(APP_NAME).map \
+           -Wl,-Map=$(EXE_BUILD_FOLDER)/mon_app.map \
            -Wl,--gc-sections \
            -nostdlib \
            -specs=nosys.specs
